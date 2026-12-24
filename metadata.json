@@ -1,0 +1,6 @@
+{
+  "name": "NEPSE VCP Screener",
+  "description": "Volatility Contraction Pattern screener, Trend Template evaluator, price-limit detector, risk sizer, and backtester for NEPSE ordinary shares.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
